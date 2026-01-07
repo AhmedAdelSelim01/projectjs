@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Register</title>
+    <link rel="stylesheet" href="register.css" />
+  </head>
+
+  <body>
+    <div class="main">
+      <div class="fram">
+        <img src="./logo.webp" alt="Logo" width="150" height="60" />
+        <div class="welcome">Create your account</div>
+
+        <p>Full Name</p>
+        <input type="text" placeholder="Your Name" id="fullname" />
+        <p id="wrongname" style="color: red; font-size: small"></p>
+        <p>Email</p>
+        <input type="email" placeholder="email@gmail.com" id="email" />
+        <p id="wrongemail" style="color: red; font-size: small"></p>
+
+        <p>Password</p>
+        <input type="password" placeholder="Enter password" id="password" />
+        <p id="wrongpass" style="color: red; font-size: small"></p>
+
+        <p>Confirm Password</p>
+        <input
+          type="password"
+          placeholder="Confirm password"
+          id="confirmPassword"
+        />
+        <p id="wrongconfirm" style="color: red; font-size: small"></p>
+
+        <button type="submit" id="registerBtn">Register</button>
+
+        <p class="singup-text">
+          Already have an account? <a href="../login/login.html">Sign-in</a>
+        </p>
+      </div>
+    </div>
+
+    <script src="registerscript.js"></script>
+  </body>
+</html>

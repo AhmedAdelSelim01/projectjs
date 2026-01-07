@@ -1,0 +1,136 @@
+/* General Reset */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f8f8f8;
+}
+
+/* Main container */
+.main {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* Header */
+.head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #fff;
+    padding: 15px 30px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    margin-bottom: 30px;
+}
+
+.head a {
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+    margin: 0 10px;
+    transition: color 0.3s;
+}
+
+.head a:hover {
+    color: #ff7052;
+}
+
+.head img {
+    cursor: pointer;
+}
+
+
+
+/* Footer / Back to Top */
+.footer {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background-color: #ff7052;
+    color: #fff;
+    padding: 12px 20px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-weight: bold;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    transition: background 0.3s;
+}
+
+.footer:hover {
+    background-color: #ff4c2e;
+}
+
+.pImg{
+    width: 100px;
+    height: 100px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.details {
+    width: 100%; /* adjust card width */
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    padding: 16px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    font-family: Arial, sans-serif;
+    text-align: center;
+    transition: transform 0.2s, box-shadow 0.2s;
+    margin: 20px;
+}
+
+.details:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.details img {
+    width: 40%;
+    height: auto;
+    border-radius: 10px;
+    margin-bottom: 12px;
+}
+
+.details p {
+    font-size: 16px;
+    margin: 6px 0;
+    color: #333;
+}
+
+.details span {
+    font-weight: bold;
+    color: #000;
+}
+
+.details button {
+    margin-top: 12px;
+    padding: 10px 20px;
+    background-color: #ff7052;
+    border: none;
+    border-radius: 8px;
+    color: #fff;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.2s;
+}
+
+.details button:hover {
+    background-color: #ff4c2e;
+}

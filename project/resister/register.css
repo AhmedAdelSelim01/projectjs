@@ -1,0 +1,86 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f8f8f8;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.main {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}
+
+.fram {
+  background-color: #fff;
+  padding: 40px 30px;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  width: 350px;
+  text-align: center;
+}
+.fram > img {
+  object-fit: cover;
+}
+
+.welcome {
+  font-size: 18px;
+  font-style: oblique;
+  color: #000;
+  margin-bottom: 20px;
+}
+
+.fram p {
+  text-align: left;
+  font-size: 12px;
+  color: #666;
+  margin: 10px 0 5px 0;
+}
+
+.fram input {
+  width: 100%;
+  padding: 12px 15px;
+  box-sizing: border-box;
+  border-radius: 8px;
+  border: 1px solid #f1f1f1;
+  margin-bottom: 15px;
+  background-color: #fff0f0;
+  outline: none;
+}
+
+.fram input:focus {
+  border-color: #ff7052;
+}
+
+.fram button {
+  width: 100%;
+  padding: 12px;
+  border-radius: 25px;
+  border: none;
+  background-color: #ff7052;
+  color: #fff;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.fram button:hover {
+  background-color: #ff4c2e;
+}
+
+.singup-text {
+  margin-top: 15px;
+  font-size: 12px;
+  color: #999;
+}
+
+.singup-text a {
+  color: #ff7052;
+  text-decoration: none;
+  font-weight: bold;
+}
